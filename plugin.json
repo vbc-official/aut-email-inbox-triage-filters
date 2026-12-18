@@ -1,0 +1,17 @@
+{
+  "name": "aut-email-inbox-triage-filters",
+  "displayName": "Automated Email Triage Rules, Labeling, and Digest Summaries (Quy tắc phân loại Email tự động, gắn nhãn và tóm tắt hộp thư hàng ngày)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-email-inbox-triage-filters",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automated Email Triage Rules, Labeling, and Digest Summaries | Quy tắc phân loại Email tự động, gắn nhãn và tóm tắt hộp thư hàng ngày - Thiết kế luồng lọc email tất định bằng Sieve",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-email-inbox-triage-filters (Quy tắc phân loại Email tự động, gắn nhãn và tóm tắt hộp thư hàng ngày) to my current task",
+    "Validate inputs and checklist for aut-email-inbox-triage-filters"
+  ]
+}
